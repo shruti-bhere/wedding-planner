@@ -1,0 +1,23 @@
+# --- Python Basics ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments (Important: Don't upload these!) ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Environment Variables (CRITICAL: Keeps keys safe) ---
+.env
+.env.local
+.env.*
+
+# --- IDE Settings (VS Code, Mac) ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- Logs ---
+*.log
